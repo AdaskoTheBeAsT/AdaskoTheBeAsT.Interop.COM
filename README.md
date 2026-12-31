@@ -1,5 +1,13 @@
 # AdaskoTheBeAsT.Interop.COM
 
+> [!WARNING]
+> **This repository is obsolete and no longer maintained.**
+>
+> All ongoing development has been consolidated into the unified monorepo:
+> **[https://github.com/AdaskoTheBeAsT/AdaskoTheBeAsT.Interop](https://github.com/AdaskoTheBeAsT/AdaskoTheBeAsT.Interop)**
+>
+> The `AdaskoTheBeAsT.Interop.COM` NuGet package continues to be published under the same package ID, assembly name, and public namespace from `AdaskoTheBeAsT.Interop` starting with `6.0.0`. Please file all new issues, discussions, and pull requests there.
+
 > Registration-free COM interop for .NET. Skip `regsvr32`, skip the registry, skip the drama.
 
 **New in 5.1:** Use `ScopedComInstance<T>` on the owning STA when multiple calls
